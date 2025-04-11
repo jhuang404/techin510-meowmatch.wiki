@@ -1,7 +1,7 @@
 #4/11 meeting note
 
 ##Decisions & Tasks:
-UI Design (Figma)|web development|API database collection|ML Smart Recommendation Engine|User Testing & Feedback Integration
+UI Design (Figma)|web development|API database collection|Personalized sorting logic|User Testing & Feedback Integration
 
 ##Features, Changes, Questions:
 
@@ -13,7 +13,7 @@ name, age, weight, breed, health issues, activity level, preference(wet/dry), bu
 using Q&A and keyword selection as Interactive method 
 
 **Smart Recommendation Engine with Food & Ingredient Database**
-Design a simple rules-based system or integrate ML logic to match cat profiles with food types.
+Design a simple rules-based system to match cat profiles with food types.
 Create scoring logic for best-match products based on health needs and user preferences.
 Create a structured database of cat foods and canned products:
 nutrition details, ingredients, texture types, flavor, and brand metadata.
