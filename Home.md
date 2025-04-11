@@ -4,6 +4,7 @@
 UI Design (Figma)|web development|API database collection|ML Smart Recommendation Engine|User Testing & Feedback Integration
 
 ##Features, Changes, Questions:
+
 ###Features:
 **User Profile & Cat Data Collection Module**
  -entry page for cat profile input:
