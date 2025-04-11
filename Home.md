@@ -6,6 +6,7 @@ UI Design (Figma)|web development|API database collection|ML Smart Recommendatio
 ##Features, Changes, Questions:
 
 ###Features:
+
 **User Profile & Cat Data Collection Module**
  -entry page for cat profile input:
 name, age, weight, breed, health issues, activity level, preference(wet/dry), budget.
