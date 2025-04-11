@@ -24,11 +24,17 @@ nutrition details, ingredients, texture types, flavor, and brand metadata.
 The placement of preference feature and the way to link to memory data.
 
 ##Timeline:
+
 Week 2: Discovery & Planning| Map user journey and define product features| Draft basic information architecture and page flows
+
 week 3: Low-Fidelity UX Design|Design structure and test layout ideas |Sketch wireframes for core screens (profile input, food list, recommendations, dislike log)| Design low-fidelity Figma prototypes|Begin database schema planning for product and profile data
+
 week 4: Data Integration| Build initial food product database with 30–50 common canned food items|Add backend data mock (JSON or Firebase/Express) |Build recommendation logic (rules-based)
+
 week 5: Basic Functionality&Smart Logic| Set up project structure (React/Vue via Cursor)|Build static food listing and detail views
+
 week 6: hifi & web-page development|Design high-fidelity UI mockups|Use Cursor to generate front-end code from Figma| Implement flavor rejection tracker 
+
 week 7: User Testing & Iteration | Improve UX based on feedback | Conduct usability testing (5–10 users, ideally cat owners)| Refine recommendation output logic and UI clarity| Iterate UI details and responsive layouts 
 
 ##challenges:
